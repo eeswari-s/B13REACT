@@ -1,0 +1,62 @@
+
+.about{
+  color: red;
+  background-color: chartreuse;
+  width: 500px;
+  height: 500px;
+  box-shadow: 15px;
+  border-radius: 10px;
+}
+
+
+.contact{
+      color: rgb(4, 56, 244);
+  background-color: rgb(16, 228, 228);
+  width: 500px;
+  height: 500px;
+  box-shadow: 15px;
+  border-radius: 10px;
+}
+
+
+.home{
+      color: rgb(193, 239, 11);
+  background-color: rgb(228, 16, 228);
+  width: 500px;
+  height: 500px;
+  box-shadow: 15px;
+  border-radius: 10px;
+}
+
+
+.footer{
+      color: rgb(4, 56, 244);
+  background-color: rgb(236, 36, 153);
+  width: 500px;
+  height: 500px;
+  box-shadow: 15px;
+  border-radius: 10px;
+}
+
+.product{
+      color: rgb(242, 242, 243);
+  background-color: rgb(234, 13, 13);
+  width: 500px;
+  height: 500px;
+  box-shadow: 15px;
+  border-radius: 10px;
+}
+
+
+.nav{
+    width: 100%;
+    padding: 10px;
+    display: flex;
+    gap: 20px;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgb(0, 0, 0);
+    color: rgb(255, 255, 255);
+}
+
+
